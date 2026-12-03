@@ -1,0 +1,5 @@
+(allow staff_dbusd_t audio_home_t (dir (read watch search open getattr)))
+(allow staff_dbusd_t audio_home_t (file (read write open)))
+(allow staff_dbusd_t flatpak_home_t (dir (read watch search open getattr)))
+(allow staff_dbusd_t flatpak_home_t (file (read open)))
+(allow staff_dbusd_t flatpak_home_t (lnk_file (read)))
