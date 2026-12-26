@@ -1,5 +1,7 @@
+;Allow flatpak apps to open ~/Music
 (allow staff_dbusd_t audio_home_t (dir (read watch search open getattr)))
 (allow staff_dbusd_t audio_home_t (file (read write open)))
+;Allow dbus to see and launch flatpak .service files, needed for certain flatpak apps to function
 (allow staff_dbusd_t flatpak_home_t (dir (read watch search open getattr)))
 (allow staff_dbusd_t flatpak_home_t (file (read open)))
 (allow staff_dbusd_t flatpak_home_t (lnk_file (read)))
