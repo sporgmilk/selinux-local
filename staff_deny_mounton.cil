@@ -1,0 +1,4 @@
+(deny staff_t fonts_cache_t(dir(mounton)))
+(deny staff_t fonts_t(dir(mounton)))
+(deny staff_t locale_t(file(mounton)))
+(deny staff_t data_home_t(dir(mounton)))
