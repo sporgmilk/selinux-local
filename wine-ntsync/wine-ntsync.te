@@ -1,7 +1,0 @@
-policy_module(wine-ntsync, 1.0)
-gen_require(`
-    type staff_wine_t;
-    type device_t;
-    class chr_file { ioctl open read };
-')
-allow staff_wine_t device_t:chr_file { ioctl open read };
