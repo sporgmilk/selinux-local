@@ -1,0 +1,4 @@
+(type torbrowser_port_t)
+(typeattributeset port_type (torbrowser_port_t))
+(allow unpriv_userdomain tor_port_t (tcp_socket (name_bind)))
+(allow unpriv_userdomain torbrowser_port_t (tcp_socket (name_bind)))
