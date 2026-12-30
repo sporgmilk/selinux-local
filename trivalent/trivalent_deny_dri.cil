@@ -1,0 +1,5 @@
+;enable this policy to deny trivalent hardware acceleration(gpu) thus forcing software rendering(cpu)
+(deny trivalent_domain dma_device_t (chr_file (open (getattr read write append ioctl lock))))
+(deny trivalent_domain dri_device_t (chr_file (open (getattr read write append ioctl lock))))
+(deny trivalent_domain dri_device_t (chr_file (map)))
+
