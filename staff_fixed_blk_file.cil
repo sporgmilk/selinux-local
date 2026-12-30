@@ -1,2 +1,3 @@
 ;Allow gnome disk to write an image to a flash drive
 (allow staff_t fixed_disk_device_t (blk_file (ioctl write)))
+(allowx staff_t fixed_disk_device_t (ioctl blk_file (0x1272)))
