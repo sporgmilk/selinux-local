@@ -5,3 +5,6 @@
 (allow staff_dbusd_t flatpak_home_t (dir (read watch search open getattr)))
 (allow staff_dbusd_t flatpak_home_t (file (read open)))
 (allow staff_dbusd_t flatpak_home_t (lnk_file (read)))
+;Allow dbus access to flatpak_t
+(allow staff_dbusd_t flatpak_t (fifo_file (read write)))
+(allow staff_dbusd_t flatpak_t (unix_stream_socket (read write)))
