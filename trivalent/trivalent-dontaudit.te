@@ -21,6 +21,8 @@ require {
 	type nsfs_t;
 	type syslogd_port_t;
 	type systemd_userdbd_runtime_t;
+	type dri_device_t;
+	class chr_file getattr;
 	class filesystem associate;
 	class file { map open read getattr };
 	class dir { read search setattr watch write };
@@ -55,3 +57,4 @@ dontaudit staff_trivalent_t nsfs_t:file getattr;
 dontaudit staff_trivalent_t syslogd_port_t:udp_socket name_bind;
 dontaudit staff_trivalent_t systemd_userdbd_runtime_t:dir read;
 dontaudit staff_trivalent_script_t self:dir write;
+dontaudit staff_trivalent_t dri_device_t:chr_file getattr;

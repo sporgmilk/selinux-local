@@ -4,6 +4,8 @@ policy_module(flatpakfull, 1.0.0)
 #
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
+# Depends on bubblewrap-selinux https://codeberg.org/HastD/bubblewrap-utils/selinux
+
 ########################################
 #
 # Declarations

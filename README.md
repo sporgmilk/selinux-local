@@ -1,1 +1,5 @@
-custom fedora selinux policies for `staff_u` confined user
+Fedora SELinux policies for SELinux confined user (staff_u).
+
+
+
+
