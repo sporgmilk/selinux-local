@@ -1,3 +1,4 @@
+;see https://github.com/fedora-selinux/selinux-policy/issues/2802#issue-3279600518
 (type torbrowser_port_t)
 (typeattributeset port_type (torbrowser_port_t))
 (allow unpriv_userdomain tor_port_t (tcp_socket (name_bind)))

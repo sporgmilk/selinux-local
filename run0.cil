@@ -1,1 +1,2 @@
+;allows staff_t to use run0
 (allow staff_t init_t(system (start)))
