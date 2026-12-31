@@ -21,6 +21,9 @@ type flatpak_exec_t;
 domain_type(flatpak_t, flatpak_exec_t)
 application_domain(flatpak_t, flatpak_exec_t)
 
+type flatpak_data_t;
+userdom_user_home_content(flatpak_data_t)
+
 role flatpak_roles types flatpak_t;
 
 unconfined_domain_noaudit(flatpak_t)
@@ -52,13 +55,13 @@ flatpak_run(staff_t, staff_r)
 gen_require(`
 	type staff_t;
 	class fifo_file write;
-	class unix_stream_socket { accept getopt ioctl write read };
+	class unix_stream_socket { getopt accept ioctl write read };
 ')
 allow flatpak_bubblewrap_t staff_t:unix_stream_socket ioctl;
 allowxperm flatpak_bubblewrap_t staff_t:unix_stream_socket ioctl 0x542a ;
 allow flatpak_bubblewrap_t staff_t:unix_stream_socket { read write };
 allow staff_t flatpak_t:fifo_file write;
-allow staff_t flatpak_t:unix_stream_socket { accept getopt read write };
+allow staff_t flatpak_t:unix_stream_socket { getopt accept read write };
 
 optional_policy(`
 	gen_require(`
