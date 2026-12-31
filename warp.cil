@@ -1,2 +1,2 @@
+;Allows cloudflare warp cli and gui to connect to warp-svc service
 (allow staff_t unconfined_service_t (unix_stream_socket (connectto)))
-(allow staff_t var_run_t (sock_file (write)))
