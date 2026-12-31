@@ -1,0 +1,3 @@
+(deny staff_t trivalent_home_t(dir (create open getattr setattr read write link unlink rename search add_name remove_name reparent rmdir lock ioctl watch watch_reads)))
+(deny staff_t trivalent_home_t(file (create open getattr setattr read write append rename link unlink ioctl lock watch watch_reads)))
+(deny staff_t trivalent_home_t(lnk_file (create getattr setattr read write append rename link unlink ioctl lock watch watch_reads)))
